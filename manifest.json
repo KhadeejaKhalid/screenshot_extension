@@ -1,0 +1,10 @@
+{
+"manifest_version":3,
+"name":"screenshort capture",
+"version":"1.0",
+"description":"capture a screenshort of current page",
+"permissions":["activeTab","tabs"],
+"action":{
+  "popup":"popup.html"
+}
+}
